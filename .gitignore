@@ -1,0 +1,23 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Platform folders are regenerated with:
+#   flutter create --platforms=android .
+# (The GitHub Actions workflow runs this automatically before each build.)
+ios/
+macos/
+linux/
+windows/
+web/
+android/
